@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+*{
+    font-family: Outfit;
+}
+
+.hide-scrollbar {
+    -ms-overflow-style: none;  
+    scrollbar-width: none; 
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+    display: none;  
+}
+
+@media (max-width:740px) {
+    .active p{
+        @apply text-white bg-blue-500
+    }
+}
